@@ -1,0 +1,12 @@
+<manifest version="1.0" type="device" >
+    <!-- vivo xushuo add for vTrust start-->
+    <hal format="aidl">
+        <name>vendor.vivo.hardware.trust</name>
+        <version>1</version>
+        <interface>
+            <name>ITrust</name>
+            <instance>default</instance>
+        </interface>
+    </hal>
+    <!-- vivo xushuo add for vTrust end -->
+</manifest>

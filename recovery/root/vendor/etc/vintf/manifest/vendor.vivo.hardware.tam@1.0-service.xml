@@ -1,0 +1,12 @@
+<manifest version="1.0" type="device" >
+    <!-- vivo yanghanqiu add for tam start-->
+    <hal format="aidl">
+        <name>vendor.vivo.hardware.tam</name>
+        <version>1</version>
+        <interface>
+            <name>ITamNative</name>
+            <instance>default</instance>
+        </interface>
+    </hal>
+    <!-- vivo yanghanqiu add for tam end -->
+</manifest>

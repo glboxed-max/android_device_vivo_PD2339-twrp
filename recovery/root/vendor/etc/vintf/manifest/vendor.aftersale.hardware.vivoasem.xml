@@ -1,0 +1,20 @@
+<manifest version="1.0" type="device">
+
+    <hal format="aidl">
+
+        <name>vendor.aftersale.hardware.vivoasem</name>
+
+        <version>1</version>
+
+        <interface>
+
+            <name>IVivoASEm</name>
+
+            <instance>default</instance>
+
+        </interface>
+
+    </hal>
+
+</manifest>
+

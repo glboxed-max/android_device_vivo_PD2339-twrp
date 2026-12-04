@@ -1,0 +1,12 @@
+<manifest version="1.0" type="device">
+    <!-- vivo zhuli add for sectee begin -->
+    <hal format="aidl">
+        <name>vendor.vivo.hardware.eid</name>
+      <version>1</version>
+        <interface>
+            <name>IEidDeviceAidl</name>
+            <instance>default</instance>
+        </interface>
+    </hal>
+    <!-- vivo zhuli add for sectee end -->
+</manifest>

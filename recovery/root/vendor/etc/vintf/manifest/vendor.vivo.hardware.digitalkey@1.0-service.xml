@@ -1,0 +1,12 @@
+<manifest version="1.0" type="device" >
+    <!-- vivo licanhua add for Digitalkey start-->
+    <hal format="aidl">
+        <name>vendor.vivo.hardware.digitalkey</name>
+        <version>1</version>
+        <interface>
+            <name>IDigitalkey</name>
+            <instance>default</instance>
+        </interface>
+    </hal>
+    <!-- vivo licanhua add for Digitalkey end -->
+</manifest>
