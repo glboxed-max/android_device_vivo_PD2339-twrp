@@ -161,27 +161,34 @@ on boot
 	chown system /sys/class/vts/vivo_ts_second/status/proximity
 	chown system /sys/class/vts/vivo_ts_second/status/rotation
 	chown system /sys/class/vts/vivo_ts_second/status/virt_prox_enable
+	setprop vendor.vivo.touch.support.vtsthp_recovery0 1
+	chown system /dev/mvts_dev
+	chmod 0660 /dev/mvts_dev
+	chown system /dev/vts_thp0
+	chmod 0660 /dev/vts_thp0
+	chown system /dev/vts_netlink
+	chmod 0660 /dev/vts_netlink
 	start touchupdate
 	start touchaddpanel
 	start touch_property-set
 
 service touchupdate /system/bin/vts_app_recovery --update
 	class core
-	user system
+	user root
 	disabled
 	seclabel u:r:recovery:s0
 	oneshot
 
 service touchaddpanel /system/bin/vts_app_recovery --addpanel
 	class core
-	user system
+	user root
 	disabled
 	seclabel u:r:recovery:s0
 	oneshot
 
 service touch_property-set /system/bin/vts_app_recovery --property-set
 	class core
-	user system
+	user root
 	disabled
 	seclabel u:r:recovery:s0
 	oneshot
