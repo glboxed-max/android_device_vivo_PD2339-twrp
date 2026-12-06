@@ -1,0 +1,7 @@
+# PD2339 recovery properties needed by vivo touch userspace
+ro.vivo.product.model=PD2339
+ro.vendor.vivo.product.model=PD2339
+ro.build.oem.projects=PD2339 PD2339B PD2339C PD2339D PD2339E PD2339F PD2339G PD2339H PD2339I
+ro.product.model=V2339A
+ro.product.device=PD2339
+ro.hardware=mt6989
